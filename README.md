@@ -243,6 +243,8 @@ mkdir -p ~/reports/night-shift
 
 Done. Open Claude Code and type `/night-shift`.
 
+Using [WorkBuddy](https://www.workbuddy.cn) instead? See [`workbuddy/`](workbuddy/) for a port that schedules the run with WorkBuddy's own automations.
+
 ### Requirements
 
 - [Claude Code CLI](https://docs.anthropic.com/en/docs/claude-code) installed and authenticated
